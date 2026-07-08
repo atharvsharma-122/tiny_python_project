@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Fixing Error
 """Password maker, https://xkcd.com/936/"""
 
 import argparse

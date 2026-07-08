@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Fixing Error
 """Manually check an argument"""
 
 import argparse

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Fixing Error
 """Picnic game"""
 
 import argparse
